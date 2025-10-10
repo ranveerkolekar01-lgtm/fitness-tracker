@@ -1,0 +1,46 @@
+#include <stdio.h>
+
+int main() {
+int goal, level;
+printf("Welcome to Fitness Tracker\n select your goal\n 1.Weight loss\n 2.muscle gain \n 3.General fitness\n Enter your choice");
+scanf("%d",&goal);
+printf("enter your level of experience\n 1. Beginner\n 2. Intermediate\n 3. Advanced\n");
+scanf("%d",&level);
+printf("----Suggested Plan-----\n");
+if(goal==1){
+    if(level==1)
+        printf("Do cardio for 30 mins\n");
+   else if(level==2)
+   printf("workout 4x / week + strength training 2x / week\n");
+   else if(level==3)
+printf("Do high intense workout and track your calories closely\n");
+else
+printf("invalid input");
+    
+}
+else if(goal==2){
+    if(level==1)
+    printf("start with full body workouts 3x / week with light weight\n");
+    else if(level==2)
+    printf("Split your workout(push/pull/ legs)and increase weight");
+    else if(level==3)
+    printf("follow hypertrophy and track progessively\n");
+    else
+    printf("invalid input");
+}
+else if(goal==3){
+    if(level==1)
+    printf("Mix walking, stretching and light weight workouts\n");
+    else if(level==2)
+    printf("alternate cardio and strength training\n");
+    else if(level==3)
+    printf("maintain a balanced routine with focus");
+    else
+    printf("invalid input");
+}
+else{
+    printf("invalid fitness goal\n");
+}
+   return 0;
+   
+}
